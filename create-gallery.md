@@ -65,17 +65,3 @@ Browse and select the photos or videos you want to upload, then click **Upload**
 ![Step 7 — Select files and click Upload](./images/create-gallery/step-07.png)
 
 ---
-
-## Step 8 — Track upload progress
-
-You can monitor the upload progress in the window. Wait until all files are done before closing.
-
-![Step 8 — Upload progress](./images/create-gallery/step-08.png)
-
----
-
-## Step 9 — You created your first gallery!
-
-That's it — your gallery is ready. You can now share it with your clients using the **Share** button.
-
-![Step 9 — Gallery created](./images/create-gallery/step-09.png)
